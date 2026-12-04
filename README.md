@@ -1,3 +1,20 @@
+# API de gerenciamento de pessoas da DIO
+
+Projeto de gerenciamento de pessoas associado à atividade Live Coding da Digital Innovation One.
+
+## Como explorar o projeto
+
+O código está em `src/`. Confira o Java requerido em `pom.xml` e use o Maven Wrapper incluído.
+
+```sh
+./mvnw spring-boot:run
+./mvnw test
+```
+
+No Windows, use `mvnw.cmd` no lugar de `./mvnw`. Preserve o crédito ao projeto original ao atualizar o README.
+
+## Documentação original
+
 <h2>Digital Innovation: Expert class - Desenvolvendo um sistema de gerenciamento de pessoas em API REST com Spring Boot</h2>
 
 Projeto desenvolvido na live onde foi apresentado pelo professor Rodrigo a criação e desenvolvimento de uma pequeno sistema para o gerenciamento de pessoas de uma empresa através de uma API REST, criada com o Spring Boot.
@@ -47,6 +64,3 @@ Abaixo, seguem links sugeridos, sobre tópicos mencionados durante a aula:
 * [Documentação oficial do Lombok](https://projectlombok.org/)
 * [Documentação oficial do Map Struct](https://mapstruct.org/)
 * [Referência para o padrão arquitetural REST](https://restfulapi.net/)
-
-
-
